@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "id": "THREAT",
+    "type": "ThreatCatalog",
+    "gemara-version": "1.6.0",
+    "version": "0.1.0",
+    "draft": true,
+    "description": "Illustrative application example only. Divergent decisions.",
+    "author": {
+      "id": "proposal",
+      "name": "Gemara application example",
+      "type": "Software Assisted"
+    },
+    "mapping-references": [
+      {
+        "id": "CAP",
+        "title": "Coverage comparison",
+        "version": "0.1.0"
+      }
+    ]
+  },
+  "title": "Divergent decisions",
+  "groups": [
+    {
+      "id": "review",
+      "title": "Review",
+      "description": "Checks used in the SDK review process."
+    }
+  ],
+  "threats": [
+    {
+      "id": "T1",
+      "group": "review",
+      "title": "Equality gets two answers",
+      "description": "Two implementations disagree at the threshold, so local feedback can mislead a contributor.",
+      "capabilities": [
+        {
+          "reference-id": "CAP",
+          "entries": [
+            {
+              "reference-id": "C1"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

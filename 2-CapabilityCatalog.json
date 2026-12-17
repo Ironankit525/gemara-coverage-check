@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "id": "CAP",
+    "type": "CapabilityCatalog",
+    "gemara-version": "1.6.0",
+    "version": "0.1.0",
+    "draft": true,
+    "description": "Illustrative application example only. Coverage comparison.",
+    "author": {
+      "id": "proposal",
+      "name": "Gemara application example",
+      "type": "Software Assisted"
+    }
+  },
+  "title": "Coverage comparison",
+  "groups": [
+    {
+      "id": "review",
+      "title": "Review",
+      "description": "Checks used in the SDK review process."
+    }
+  ],
+  "capabilities": [
+    {
+      "id": "C1",
+      "group": "review",
+      "title": "Classify a coverage value",
+      "description": "Compare the reported total with a threshold locally and in CI."
+    }
+  ]
+}

@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  />
+  <title>Gemara | Coverage and evidence walkthrough</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: #0e1826;
+      color: #edf4ff;
+      font:
+        16px/1.45 system-ui,
+        sans-serif;
+    }
+    header,
+    nav,
+    main,
+    footer {
+      max-width: 1080px;
+      margin: auto;
+      padding: 20px 30px;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      font-size: 23px;
+      font-weight: 680;
+    }
+    header small {
+      margin-left: auto;
+      color: #b2cce9;
+      font-size: 14px;
+      font-weight: 500;
+    }
+    nav {
+      padding-block: 0;
+      display: flex;
+      gap: 26px;
+      border-bottom: 1px solid #34445a;
+      overflow-x: auto;
+    }
+    button,
+    select {
+      border-radius: 6px;
+      background: #223650;
+      border: 1px solid #57718b;
+      color: white;
+      font: inherit;
+      padding: 7px 14px;
+      cursor: pointer;
+    }
+    button:hover,
+    select:hover {
+      background: #28476e;
+    }
+    nav button {
+      background: none;
+      border: 0;
+      padding: 9px 0;
+      border-radius: 0;
+      white-space: nowrap;
+      border-bottom: 3px solid transparent;
+      color: #c3d1e1;
+    }
+    nav button[aria-pressed="true"] {
+      border-color: #69c0ff;
+      color: #83d4ff;
+    }
+    main {
+      padding-bottom: 2px;
+    }
+    h1 {
+      font-size: 25px;
+      margin: 0 0 3px;
+    }
+    p {
+      margin: 6px 0 13px;
+      color: #bed0e7;
+    }
+    b {
+      color: #f5faff;
+    }
+    .row {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin: 18px 0;
+    }
+    label {
+      color: #c2d0e0;
+    }
+    select {
+      margin-left: 6px;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      font-variant-numeric: tabular-nums;
+      background: #152337;
+    }
+    th,
+    td {
+      padding: 9px 15px;
+      text-align: left;
+      border-bottom: 1px solid #34445a;
+    }
+    th {
+      color: #bbd5ef;
+      background: #20334d;
+      font-weight: 600;
+    }
+    tr.bad {
+      background: #392728;
+    }
+    .pass {
+      color: #77e7c5;
+    }
+    .fail {
+      color: #ffb486;
+    }
+    article {
+      padding: 13px 16px;
+      border-left: 3px solid;
+      background: #192b40;
+      margin-top: 14px;
+      font-weight: 500;
+    }
+    code,
+    pre {
+      font:
+        15px/1.55 Menlo,
+        monospace;
+    }
+    pre {
+      background: #08111c;
+      border: 1px solid #32445c;
+      padding: 16px;
+      margin: 12px 0;
+      border-radius: 6px;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+    }
+    footer {
+      font-size: 14px;
+      color: #9db4cd;
+      padding: 16px 30px 23px;
+    }
+    .right {
+      margin-left: auto;
+    }
+    details {
+      margin-top: 12px;
+    }
+    summary {
+      cursor: pointer;
+      color: #8dd7ff;
+    }
+    section {
+      max-width: 1080px;
+      margin: auto;
+      background: #0e1826;
+    }
+    strong {
+      color: #91dbff;
+    }
+    a {
+      color: #8dd7ff;
+    }
+    @media (max-width: 650px) {
+      header,
+      main,
+      nav,
+      footer {
+        padding-inline: 12px;
+      }
+      header small {
+        display: none;
+      }
+      nav {
+        gap: 14px;
+      }
+      body {
+        font-size: 14px;
+      }
+      td,
+      th {
+        padding: 7px 5px;
+      }
+      select {
+        max-width: 80vw;
+      }
+      .right {
+        margin: 0;
+      }
+      pre,
+      code {
+        font-size: 12px;
+      }
+    }
+  </style>
+  <section>
+    <header>
+      <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
+        <path
+          d="M3 9L10 3H22L29 9 16 29Z M3 9H29 M10 3L9 9 16 29 23 9 22 3"
+          fill="none"
+          stroke="#70d7ea"
+          stroke-width="2"
+          stroke-linejoin="round"
+        /></svg
+      >Gemara proof of concept<small
+        >ANKIT KUMAR &nbsp; / &nbsp; WINTER 2027</small
+      >
+    </header>
+    <nav aria-label="Example views"></nav>
+    <main></main>
+    <footer>
+      Offline example · Synthetic coverage data · No project release was
+      assessed
+    </footer>
+  </section>
+  <script>
+    const docs = {"GUIDE": {"metadata": {"id": "GUIDE", "type": "GuidanceCatalog", "gemara-version": "1.6.0", "version": "0.1.0", "draft": true, "description": "Illustrative application example only. Predictable review decisions.", "author": {"id": "proposal", "name": "Gemara application example", "type": "Software Assisted"}}, "title": "Predictable review decisions", "groups": [{"id": "review", "title": "Review", "description": "Checks used in the SDK review process."}], "type": "Best Practice", "guidelines": [{"id": "G1", "group": "review", "title": "Reproduce the gate", "objective": "A contributor can predict the review outcome from the same coverage total and policy."}]}, "CAP": {"metadata": {"id": "CAP", "type": "CapabilityCatalog", "gemara-version": "1.6.0", "version": "0.1.0", "draft": true, "description": "Illustrative application example only. Coverage comparison.", "author": {"id": "proposal", "name": "Gemara application example", "type": "Software Assisted"}}, "title": "Coverage comparison", "groups": [{"id": "review", "title": "Review", "description": "Checks used in the SDK review process."}], "capabilities": [{"id": "C1", "group": "review", "title": "Classify a coverage value", "description": "Compare the reported total with a threshold locally and in CI."}]}, "THREAT": {"metadata": {"id": "THREAT", "type": "ThreatCatalog", "gemara-version": "1.6.0", "version": "0.1.0", "draft": true, "description": "Illustrative application example only. Divergent decisions.", "author": {"id": "proposal", "name": "Gemara application example", "type": "Software Assisted"}, "mapping-references": [{"id": "CAP", "title": "Coverage comparison", "version": "0.1.0"}]}, "title": "Divergent decisions", "groups": [{"id": "review", "title": "Review", "description": "Checks used in the SDK review process."}], "threats": [{"id": "T1", "group": "review", "title": "Equality gets two answers", "description": "Two implementations disagree at the threshold, so local feedback can mislead a contributor.", "capabilities": [{"reference-id": "CAP", "entries": [{"reference-id": "C1"}]}]}]}, "CHECK": {"metadata": {"id": "CHECK", "type": "ControlCatalog", "gemara-version": "1.6.0", "version": "0.1.0", "draft": true, "description": "Illustrative application example only. Coverage consistency.", "author": {"id": "proposal", "name": "Gemara application example", "type": "Software Assisted"}, "mapping-references": [{"id": "GUIDE", "title": "Predictable review decisions", "version": "0.1.0"}, {"id": "THREAT", "title": "Divergent decisions", "version": "0.1.0"}], "applicability-groups": [{"id": "sdk-pr", "title": "SDK pull requests", "description": "Go SDK changes subject to the Linux coverage check."}]}, "title": "Coverage consistency", "groups": [{"id": "review", "title": "Review", "description": "Checks used in the SDK review process."}], "controls": [{"id": "CTL1", "title": "Compare boundary outcomes", "group": "review", "objective": "Local and CI comparisons agree for the same input.", "guidelines": [{"reference-id": "GUIDE", "entries": [{"reference-id": "G1"}]}], "threats": [{"reference-id": "THREAT", "entries": [{"reference-id": "T1"}]}], "assessment-requirements": [{"id": "AR1", "text": "Both comparisons MUST give the same decision at 70.9, 71.0 and 71.1 percent for a threshold of 71 percent.", "applicability": ["sdk-pr"]}]}]}, "POL": {"metadata": {"id": "POL", "type": "Policy", "gemara-version": "1.6.0", "version": "0.1.0", "draft": true, "description": "Illustrative application example only. Example SDK review policy.", "author": {"id": "proposal", "name": "Gemara application example", "type": "Software Assisted"}, "mapping-references": [{"id": "CHECK", "title": "Coverage consistency", "version": "0.1.0"}]}, "title": "Example SDK review policy", "contacts": {"responsible": ["reviewer"], "accountable": ["reviewer"]}, "stakeholders": {"parties": [{"id": "demo-team", "name": "Illustrative review team", "type": "Group", "contact": {"name": "Example reviewer"}}], "roles": [{"id": "reviewer", "title": "Reviewer"}], "assignments": [{"role-id": "reviewer", "party-ids": ["demo-team"]}]}, "scope": {"in": {"technologies": ["Go SDK coverage comparisons in the example"]}}, "imports": {"catalogs": [{"reference-id": "CHECK", "applicability": ["sdk-pr"]}]}, "adherence": {"non-compliance": "Ask for a decision about equality and repeat the comparison."}}, "EVAL": {"metadata": {"id": "EVAL", "type": "EvaluationLog", "gemara-version": "1.6.0", "version": "0.1.0", "draft": true, "description": "Illustrative application example only. Illustrative boundary test.", "author": {"id": "proposal", "name": "Gemara application example", "type": "Software Assisted"}, "mapping-references": [{"id": "CHECK", "title": "Coverage consistency", "version": "0.1.0"}, {"id": "POL", "title": "Example SDK review policy", "version": "0.1.0"}]}, "target": {"id": "comparison-demo", "name": "Synthetic comparison of two predicates", "type": "Software", "environment": "illustration"}, "result": "Failed", "evaluations": [{"name": "Compare the predicates", "control": {"reference-id": "CHECK", "entry-id": "CTL1"}, "result": "Failed", "message": "Only the 71.0 percent input produces different decisions. These are modelled comparisons, not SDK test results.", "assessment-logs": [{"requirement": {"reference-id": "CHECK", "entry-id": "AR1"}, "description": "Synthetic data and timestamps for a worked example.", "result": "Failed", "message": "Only the 71.0 percent input produces different decisions. These are modelled comparisons, not SDK test results.", "applicability": ["sdk-pr"], "steps": ["Compare x >= 71 with x > 71 for three inputs."], "steps-executed": 1, "start": "2026-12-01T00:00:00Z", "end": "2026-12-01T00:00:01Z", "evidence": [{"id": "EV1", "type": "comparison", "description": "Synthetic input percentages and outcomes", "collected-at": "2026-12-01T00:00:01Z", "payload": {"inputs": [70.9, 71.0, 71.1], "inclusive": [false, true, true], "strict": [false, false, true]}}]}]}]}, "AUDIT": {"metadata": {"id": "AUDIT", "type": "AuditLog", "gemara-version": "1.6.0", "version": "0.1.0", "draft": true, "description": "Illustrative application example only. Illustrative review of the comparison.", "author": {"id": "proposal", "name": "Gemara application example", "type": "Software Assisted"}, "mapping-references": [{"id": "POL", "title": "Example SDK review policy", "version": "0.1.0"}, {"id": "CHECK", "title": "Coverage consistency", "version": "0.1.0"}, {"id": "EVAL", "title": "Illustrative boundary test", "version": "0.1.0"}]}, "target": {"id": "comparison-demo", "name": "Synthetic comparison of two predicates", "type": "Software", "environment": "illustration"}, "summary": "The example fails the consistency requirement at equality. No project release was audited.", "criteria": [{"reference-id": "POL"}, {"reference-id": "CHECK"}], "results": [{"id": "R1", "title": "Equality needs a decision", "type": "Gap", "description": "Only the 71.0 percent input produces different decisions. These are modelled comparisons, not SDK test results.", "criteria-reference": {"reference-id": "CHECK", "entries": [{"reference-id": "CTL1"}]}, "evidence": [{"id": "EV2", "type": "EvaluationLog", "description": "Example evaluation of the boundary requirement", "collected-at": "2026-12-01T00:00:02Z", "source": {"reference-id": "EVAL", "entry-id": "AR1"}}], "recommendations": [{"id": "REC1", "text": "Agree on an operator, align both comparisons and rerun the three cases.", "required": true}]}]}},
+      checkOutput = "Valid GuidanceCatalog\nValid CapabilityCatalog\nValid ThreatCatalog\nValid ControlCatalog\nValid Policy\nValid EvaluationLog\nValid AuditLog\nSelected example links and three comparison pairs verified\nRejected undeclared applicability group\nCUE accepted the external identifier. The separate lookup caught missing T9.\n",
+      fixtureOutput = "GuidanceCatalog   accepted 2   rejected 8\nCapabilityCatalog   accepted 2   rejected 6\nThreatCatalog   accepted 1   rejected 4\nControlCatalog   accepted 6   rejected 8\nPolicy   accepted 7   rejected 24\nEvaluationLog   accepted 3   rejected 14\nAuditLog   accepted 3   rejected 21\n";
+    const el = (q) => document.querySelector(q),
+      main = el("main"),
+      keys = Object.keys(docs),
+      tabs = ["Coverage", "References", "Artifacts", "Validation"];
+    let tab = 0,
+      local = ">=",
+      ci = ">",
+      selected = "EVAL",
+      ref = "T1";
+    const clone = (o) => JSON.parse(JSON.stringify(o));
+    function compute() {
+      const copy = clone(docs),
+        log = copy.EVAL,
+        evaluation = log.evaluations[0],
+        assessment = evaluation["assessment-logs"][0],
+        audit = copy.AUDIT;
+      const raw = assessment.evidence[0].payload,
+        check = (op, x) => (op === ">=" ? x >= 71 : x > 71);
+      const rows = raw.inputs.map((x) => [x, check(local, x), check(ci, x)]);
+      const pass = rows.every(([x, a, b]) => a === b);
+      const msg = pass
+        ? "Both comparisons agree for all three synthetic inputs."
+        : "The two comparisons disagree at 71.0 percent.";
+      log.result =
+        evaluation.result =
+        assessment.result =
+          pass ? "Passed" : "Failed";
+      evaluation.message = assessment.message = msg;
+      assessment.steps = [
+        "Compare x " + local + " 71 with x " + ci + " 71 for three inputs.",
+      ];
+      assessment.evidence[0].payload = {
+        inputs: raw.inputs,
+        localOperator: local,
+        ciOperator: ci,
+        local: rows.map((r) => r[1]),
+        ci: rows.map((r) => r[2]),
+      };
+      let result = audit.results[0];
+      audit.summary = msg + " No project release was audited.";
+      result.description = msg;
+      if (pass) {
+        result.type = "Observation";
+        result.title = "The comparison rules agree";
+        delete result.recommendations;
+      }
+      return { rows, pass, copy };
+    }
+    function option(op, active) {
+      return (
+        '<option value="' +
+        op +
+        '" ' +
+        (op === active ? "selected" : "") +
+        ">" +
+        (op === ">=" ? "≥ 71%" : "&gt; 71%") +
+        "</option>"
+      );
+    }
+    function sel(id, v) {
+      return (
+        '<select id="' +
+        id +
+        '">' +
+        option(">=", v) +
+        option(">", v) +
+        "</select>"
+      );
+    }
+    function render() {
+      el("nav").innerHTML = tabs
+        .map(
+          (t, i) =>
+            '<button aria-pressed="' + (i === tab) + '">' + t + "</button>",
+        )
+        .join("");
+      document.querySelectorAll("nav button").forEach(
+        (b, i) =>
+          (b.onclick = () => {
+            tab = i;
+            render();
+          }),
+      );
+      let { pass, rows, copy } = compute();
+      if (tab === 0) {
+        main.innerHTML =
+          '<h1>Do the two coverage rules agree?</h1><p>CHECK / CTL1 / AR1 &nbsp; · &nbsp; Evaluate three inputs at the 71% threshold.</p><div class="row"><label>Local rule ' +
+          sel("local", local) +
+          "</label><label>CI rule " +
+          sel("ci", ci) +
+          '</label><button class="right" id="reset">Reset rules</button></div><table><thead><tr><th>Input</th><th>Local</th><th>CI</th><th>Agreement</th></tr></thead><tbody>' +
+          rows
+            .map(
+              ([x, a, b]) =>
+                '<tr class="' +
+                (a !== b ? "bad" : "") +
+                '"><td>' +
+                x.toFixed(1) +
+                "%</td><td>" +
+                (a ? "Pass" : "Fail") +
+                "</td><td>" +
+                (b ? "Pass" : "Fail") +
+                '</td><td class="' +
+                (a === b ? "pass" : "fail") +
+                '">' +
+                (a === b ? "✓ Match" : "× Mismatch") +
+                "</td></tr>",
+            )
+            .join("") +
+          '</tbody></table><article class="' +
+          (pass ? "pass" : "fail") +
+          '" role="status">AR1 &nbsp; / &nbsp; ' +
+          copy.EVAL.result +
+          " &nbsp; · &nbsp; " +
+          copy.EVAL.evaluations[0].message +
+          "</article>";
+        el("#local").onchange = (e) => {
+          local = e.target.value;
+          render();
+          el("#local").focus();
+        };
+        el("#ci").onchange = (e) => {
+          ci = e.target.value;
+          render();
+          el("#ci").focus();
+        };
+        el("#reset").onclick = () => {
+          local = ">=";
+          ci = ">";
+          render();
+        };
+      } else if (tab === 1) {
+        let changed = clone(docs.CHECK.controls[0].threats[0]);
+        changed.entries[0]["reference-id"] = ref;
+        const exists = docs[changed["reference-id"]].threats.some(
+          (t) => t.id === ref,
+        );
+        main.innerHTML =
+          '<h1>Can CTL1 find its threat?</h1><p>This exercise changes a scratch copy. The seven source documents stay intact.</p><div class="row"><label>Threat entry <select id="target"><option>T1</option><option>T9</option></select></label><button id="break">' +
+          (exists ? "Break reference" : "Restore T1") +
+          '</button></div><table><tr><th>Check</th><th>Observed value</th><th>Result</th></tr><tr><td>Single-file CUE check</td><td>ControlCatalog</td><td class="pass">✓ Valid</td></tr><tr><td>External reference</td><td>THREAT / ' +
+          ref +
+          '</td><td class="' +
+          (exists ? "pass" : "fail") +
+          '">' +
+          (exists ? "✓ Resolved" : "× Missing") +
+          '</td></tr></table><article class="' +
+          (exists ? "pass" : "fail") +
+          '">' +
+          (exists
+            ? "T1 resolves to “Equality gets two answers”."
+            : "T9 is missing. The threat catalog contains only T1.") +
+          "</article><p>Single-file results are recorded CUE checks. The external lookup runs here.</p>";
+        el("#target").value = ref;
+        el("#target").onchange = (e) => {
+          ref = e.target.value;
+          render();
+        };
+        el("#break").onclick = () => {
+          ref = exists ? "T9" : "T1";
+          render();
+        };
+      } else if (tab === 2) {
+        main.innerHTML =
+          '<h1>Inspect the seven Gemara documents</h1><p>Evaluation and audit results follow the rules selected on the Coverage tab.</p><div class="row"><label>Document <select id="doc">' +
+          keys
+            .map(
+              (k) =>
+                '<option value="' +
+                k +
+                '">' +
+                copy[k].metadata.type +
+                "</option>",
+            )
+            .join("") +
+          '</select></label><button class="right" id="save">Save JSON</button></div><article class="' +
+          (pass ? "pass" : "fail") +
+          '">CTL1 → AR1 &nbsp; / &nbsp; ' +
+          copy.EVAL.result +
+          " &nbsp; / &nbsp; Audit result R1 · " +
+          copy.AUDIT.results[0].type +
+          '</article><pre id="raw"></pre>';
+        el("#raw").textContent = JSON.stringify(copy[selected], null, 2);
+        el("#doc").value = selected;
+        el("#doc").onchange = (e) => {
+          selected = e.target.value;
+          render();
+        };
+        el("#save").onclick = () => {
+          let a = document.createElement("a");
+          a.href = URL.createObjectURL(
+            new Blob([el("#raw").textContent], { type: "application/json" }),
+          );
+          a.download = copy[selected].metadata.type + ".json";
+          a.click();
+          setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+        };
+      } else {
+        main.innerHTML =
+          '<h1>Recorded validation output</h1><p>CUE v0.15.4 &nbsp; / &nbsp; gemaraproj/gemara @ 69714b0 &nbsp; / &nbsp; Original fixtures</p><pre id="run"></pre><details><summary>109 specification fixtures · 24 accepted, 85 rejected as expected</summary><pre id="test"></pre></details><p>These saved checks can be repeated with the scripts in the source package.</p>';
+        el("#run").textContent =
+          "$ python3 verify.py spec\n" + checkOutput.trim();
+        el("#test").textContent =
+          "$ ruby fixtures.rb spec\n" + fixtureOutput.trim();
+      }
+    }
+    render();
+  </script>
+</html>

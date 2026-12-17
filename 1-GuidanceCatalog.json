@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "id": "GUIDE",
+    "type": "GuidanceCatalog",
+    "gemara-version": "1.6.0",
+    "version": "0.1.0",
+    "draft": true,
+    "description": "Illustrative application example only. Predictable review decisions.",
+    "author": {
+      "id": "proposal",
+      "name": "Gemara application example",
+      "type": "Software Assisted"
+    }
+  },
+  "title": "Predictable review decisions",
+  "groups": [
+    {
+      "id": "review",
+      "title": "Review",
+      "description": "Checks used in the SDK review process."
+    }
+  ],
+  "type": "Best Practice",
+  "guidelines": [
+    {
+      "id": "G1",
+      "group": "review",
+      "title": "Reproduce the gate",
+      "objective": "A contributor can predict the review outcome from the same coverage total and policy."
+    }
+  ]
+}

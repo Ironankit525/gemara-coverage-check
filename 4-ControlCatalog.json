@@ -1,0 +1,79 @@
+{
+  "metadata": {
+    "id": "CHECK",
+    "type": "ControlCatalog",
+    "gemara-version": "1.6.0",
+    "version": "0.1.0",
+    "draft": true,
+    "description": "Illustrative application example only. Coverage consistency.",
+    "author": {
+      "id": "proposal",
+      "name": "Gemara application example",
+      "type": "Software Assisted"
+    },
+    "mapping-references": [
+      {
+        "id": "GUIDE",
+        "title": "Predictable review decisions",
+        "version": "0.1.0"
+      },
+      {
+        "id": "THREAT",
+        "title": "Divergent decisions",
+        "version": "0.1.0"
+      }
+    ],
+    "applicability-groups": [
+      {
+        "id": "sdk-pr",
+        "title": "SDK pull requests",
+        "description": "Go SDK changes subject to the Linux coverage check."
+      }
+    ]
+  },
+  "title": "Coverage consistency",
+  "groups": [
+    {
+      "id": "review",
+      "title": "Review",
+      "description": "Checks used in the SDK review process."
+    }
+  ],
+  "controls": [
+    {
+      "id": "CTL1",
+      "title": "Compare boundary outcomes",
+      "group": "review",
+      "objective": "Local and CI comparisons agree for the same input.",
+      "guidelines": [
+        {
+          "reference-id": "GUIDE",
+          "entries": [
+            {
+              "reference-id": "G1"
+            }
+          ]
+        }
+      ],
+      "threats": [
+        {
+          "reference-id": "THREAT",
+          "entries": [
+            {
+              "reference-id": "T1"
+            }
+          ]
+        }
+      ],
+      "assessment-requirements": [
+        {
+          "id": "AR1",
+          "text": "Both comparisons MUST give the same decision at 70.9, 71.0 and 71.1 percent for a threshold of 71 percent.",
+          "applicability": [
+            "sdk-pr"
+          ]
+        }
+      ]
+    }
+  ]
+}

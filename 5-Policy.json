@@ -1,0 +1,77 @@
+{
+  "metadata": {
+    "id": "POL",
+    "type": "Policy",
+    "gemara-version": "1.6.0",
+    "version": "0.1.0",
+    "draft": true,
+    "description": "Illustrative application example only. Example SDK review policy.",
+    "author": {
+      "id": "proposal",
+      "name": "Gemara application example",
+      "type": "Software Assisted"
+    },
+    "mapping-references": [
+      {
+        "id": "CHECK",
+        "title": "Coverage consistency",
+        "version": "0.1.0"
+      }
+    ]
+  },
+  "title": "Example SDK review policy",
+  "contacts": {
+    "responsible": [
+      "reviewer"
+    ],
+    "accountable": [
+      "reviewer"
+    ]
+  },
+  "stakeholders": {
+    "parties": [
+      {
+        "id": "demo-team",
+        "name": "Illustrative review team",
+        "type": "Group",
+        "contact": {
+          "name": "Example reviewer"
+        }
+      }
+    ],
+    "roles": [
+      {
+        "id": "reviewer",
+        "title": "Reviewer"
+      }
+    ],
+    "assignments": [
+      {
+        "role-id": "reviewer",
+        "party-ids": [
+          "demo-team"
+        ]
+      }
+    ]
+  },
+  "scope": {
+    "in": {
+      "technologies": [
+        "Go SDK coverage comparisons in the example"
+      ]
+    }
+  },
+  "imports": {
+    "catalogs": [
+      {
+        "reference-id": "CHECK",
+        "applicability": [
+          "sdk-pr"
+        ]
+      }
+    ]
+  },
+  "adherence": {
+    "non-compliance": "Ask for a decision about equality and repeat the comparison."
+  }
+}

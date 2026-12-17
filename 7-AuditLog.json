@@ -1,0 +1,82 @@
+{
+  "metadata": {
+    "id": "AUDIT",
+    "type": "AuditLog",
+    "gemara-version": "1.6.0",
+    "version": "0.1.0",
+    "draft": true,
+    "description": "Illustrative application example only. Illustrative review of the comparison.",
+    "author": {
+      "id": "proposal",
+      "name": "Gemara application example",
+      "type": "Software Assisted"
+    },
+    "mapping-references": [
+      {
+        "id": "POL",
+        "title": "Example SDK review policy",
+        "version": "0.1.0"
+      },
+      {
+        "id": "CHECK",
+        "title": "Coverage consistency",
+        "version": "0.1.0"
+      },
+      {
+        "id": "EVAL",
+        "title": "Illustrative boundary test",
+        "version": "0.1.0"
+      }
+    ]
+  },
+  "target": {
+    "id": "comparison-demo",
+    "name": "Synthetic comparison of two predicates",
+    "type": "Software",
+    "environment": "illustration"
+  },
+  "summary": "The example fails the consistency requirement at equality. No project release was audited.",
+  "criteria": [
+    {
+      "reference-id": "POL"
+    },
+    {
+      "reference-id": "CHECK"
+    }
+  ],
+  "results": [
+    {
+      "id": "R1",
+      "title": "Equality needs a decision",
+      "type": "Gap",
+      "description": "Only the 71.0 percent input produces different decisions. These are modelled comparisons, not SDK test results.",
+      "criteria-reference": {
+        "reference-id": "CHECK",
+        "entries": [
+          {
+            "reference-id": "CTL1"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "id": "EV2",
+          "type": "EvaluationLog",
+          "description": "Example evaluation of the boundary requirement",
+          "collected-at": "2026-12-01T00:00:02Z",
+          "source": {
+            "reference-id": "EVAL",
+            "entry-id": "AR1"
+          }
+        }
+      ],
+      "recommendations": [
+        {
+          "id": "REC1",
+          "text": "Agree on an operator, align both comparisons and rerun the three cases.",
+          "required": true
+        }
+      ]
+    }
+  ]
+}

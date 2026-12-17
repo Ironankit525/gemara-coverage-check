@@ -1,0 +1,90 @@
+{
+  "metadata": {
+    "id": "EVAL",
+    "type": "EvaluationLog",
+    "gemara-version": "1.6.0",
+    "version": "0.1.0",
+    "draft": true,
+    "description": "Illustrative application example only. Illustrative boundary test.",
+    "author": {
+      "id": "proposal",
+      "name": "Gemara application example",
+      "type": "Software Assisted"
+    },
+    "mapping-references": [
+      {
+        "id": "CHECK",
+        "title": "Coverage consistency",
+        "version": "0.1.0"
+      },
+      {
+        "id": "POL",
+        "title": "Example SDK review policy",
+        "version": "0.1.0"
+      }
+    ]
+  },
+  "target": {
+    "id": "comparison-demo",
+    "name": "Synthetic comparison of two predicates",
+    "type": "Software",
+    "environment": "illustration"
+  },
+  "result": "Failed",
+  "evaluations": [
+    {
+      "name": "Compare the predicates",
+      "control": {
+        "reference-id": "CHECK",
+        "entry-id": "CTL1"
+      },
+      "result": "Failed",
+      "message": "Only the 71.0 percent input produces different decisions. These are modelled comparisons, not SDK test results.",
+      "assessment-logs": [
+        {
+          "requirement": {
+            "reference-id": "CHECK",
+            "entry-id": "AR1"
+          },
+          "description": "Synthetic data and timestamps for a worked example.",
+          "result": "Failed",
+          "message": "Only the 71.0 percent input produces different decisions. These are modelled comparisons, not SDK test results.",
+          "applicability": [
+            "sdk-pr"
+          ],
+          "steps": [
+            "Compare x >= 71 with x > 71 for three inputs."
+          ],
+          "steps-executed": 1,
+          "start": "2026-12-01T00:00:00Z",
+          "end": "2026-12-01T00:00:01Z",
+          "evidence": [
+            {
+              "id": "EV1",
+              "type": "comparison",
+              "description": "Synthetic input percentages and outcomes",
+              "collected-at": "2026-12-01T00:00:01Z",
+              "payload": {
+                "inputs": [
+                  70.9,
+                  71.0,
+                  71.1
+                ],
+                "inclusive": [
+                  false,
+                  true,
+                  true
+                ],
+                "strict": [
+                  false,
+                  false,
+                  true
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
